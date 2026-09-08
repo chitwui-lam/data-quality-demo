@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,amount_hkd,status,channel
+O-1001,2026-08-01,C-01,120.50,paid,web
+O-1002,2026-08-01,C-02,80.00,pending,app
+O-1003,2026-08-02,C-01,0.00,paid,web
+O-1004,2026-08-02,,250.00,paid,store
+O-1005,2026-08-03,C-03,999999,paid,web
+O-1006,2026-08-03,C-04,45.00,shipped,app
+O-1007,2026-08-04,C-02,60.00,pending,web
+O-1008,2026-08-04,C-05,30.00,cancelled,app
+O-1001,2026-08-05,C-06,10.00,paid,web
+O-1009,,C-07,15.00,refunded,store

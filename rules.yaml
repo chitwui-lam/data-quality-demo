@@ -1,0 +1,27 @@
+# Hard rules fail the run (exit 1). Soft rules warn only.
+dataset: orders
+key: order_id
+required_columns:
+  - order_id
+  - order_date
+  - customer_id
+  - amount_hkd
+  - status
+null_rate_max:
+  customer_id: 0.0
+  amount_hkd: 0.0
+  status: 0.0
+  order_date: 0.0
+ranges:
+  amount_hkd:
+    min: 0
+    max: 100000
+enums:
+  status:
+    - paid
+    - pending
+    - cancelled
+    - refunded
+soft:
+  # warn if more than 20% of rows are pending
+  pending_share_max: 0.20
