@@ -17,10 +17,11 @@ Synthetic only. No company data. No credentials.
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+pip install -e .
 python -m data_quality_demo --input data/synthetic/orders.csv --rules rules.yaml
 ```
 
-Expected: report printed; process exits `0` if all hard rules pass.
+Expected: a report is printed. The bundled sample is intentionally messy, so this command exits `1` (hard-rule failures). Exit `0` only when every hard rule passes.
 
 ## Layout
 
